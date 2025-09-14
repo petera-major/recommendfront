@@ -1,0 +1,27 @@
+/* Scoped styles for Landing only */
+.landing {
+    --font-size: 16px;
+    --background: #ffffff;
+    --foreground: oklch(0.145 0 0);
+    --card: #ffffff;
+    --card-foreground: oklch(0.145 0 0);
+    --primary: #030213;
+    --primary-foreground: #ffffff;
+    --border: rgba(0, 0, 0, 0.1);
+    --radius: 10px;
+  
+    background: var(--background);
+    color: var(--foreground);
+    font-size: var(--font-size);
+  }
+  
+  /* Optional dark mode just for landing if you add .dark to the wrapper */
+  .landing.dark {
+    --background: oklch(0.145 0 0);
+    --foreground: oklch(0.985 0 0);
+    --primary: oklch(0.985 0 0);
+    --primary-foreground: oklch(0.205 0 0);
+    --border: oklch(0.269 0 0);
+  }
+  
+  
